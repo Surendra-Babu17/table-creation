@@ -1,0 +1,28 @@
+th{
+   
+    font-family: Arial, Helvetica, sans-serif;
+}
+tr{
+    margin-top: 20px;
+    padding: 20px;
+}
+td{
+    padding: 20px;
+}
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+div:hover{
+    background-color: rgb(237, 238, 240);
+    color: black;
+    border-radius: 10px;
+    padding: 50px;
+    box-shadow: 0px 0px 10px;
+    cursor: pointer;
+    margin-left: 10%;
+    margin-right: 10%;
+    align-content: center;
+    justify-content: center;
+}
